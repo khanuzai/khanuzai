@@ -1,6 +1,6 @@
 # hi, i'm abdullah <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Bat.png" alt="Bat" width="35" height="35" />
 
-cs + business @ waterloo + laurier
+**cs + business @ waterloo + laurier**
 
 currently vibing with react, python, and security stuff. exploring fintech, full-stack, and figuring out what problems i want to solve.
 
