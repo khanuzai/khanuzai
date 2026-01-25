@@ -1,22 +1,21 @@
-# hi, i'm abdullah 🦇
+# hi, i'm abdullah <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Bat.png" alt="Bat" width="35" height="35" />
 
-**cs + business @ waterloo + laurier**
+cs + business @ waterloo + laurier
 
-i'm currently vibing with react, python, and security stuff. exploring fintech, full-stack, and trying to figure out what problems i actually want to spend years solving.
-
-check out my site: [khanzai.vercel.app](https://khanzai.vercel.app)
+currently vibing with react, python, and security stuff. exploring fintech, full-stack, and figuring out what problems i want to solve.
 
 ---
 
-### what i'm working on:
+### tech stack
 
-- 🔐 security modeling tools (ASGS)
-- 🤖 automation projects (AutoForm)
-- 💼 learning fintech & full-stack
-- 🦇 watching batman for the 10th time
-
----
-
-### tech i mess with:
-
-`python` `javascript` `typescript` `react` `node.js` `fastapi` `sql` `c++` `java`
+<p align="left">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="python" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="typescript" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="nodejs" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="fastapi" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="sql" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="cpp" width="45" height="45"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="java" width="45" height="45"/>
+</p>
